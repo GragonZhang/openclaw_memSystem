@@ -1,0 +1,26 @@
+{
+  "name": "openclaw-memory-system",
+  "version": "3.0.0",
+  "description": "OpenClaw Enhanced Memory System v3.0 - Integrating Claude-Mem + SimpleMem + mem0",
+  "type": "module",
+  "scripts": {
+    "dev:worker": "bun run worker/index.ts",
+    "dev:plugin": "bun run plugin/index.ts",
+    "build": "tsc",
+    "test": "bun test",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "@types/node": "^20.0.0",
+    "better-sqlite3": "^9.0.0",
+    "chromadb": "^1.8.0",
+    "neo4j-driver": "^5.15.0",
+    "openai": "^4.20.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "bun-types": "latest",
+    "typescript": "^5.3.0"
+  }
+}
